@@ -1,5 +1,3 @@
-## Introduction
-
 To generate a solution for building for the Universal Windows Platform, you need to pass a *toolchain file* to CMake. The file is located in the ez repository under **Code/BuildSystem/CMake/toolchain-winstore.cmake**.
 
 ## Using the CMake GUI
