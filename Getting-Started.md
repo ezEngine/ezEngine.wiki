@@ -16,6 +16,8 @@ ezEngine is currently only distributed as source, there are no precompiled binar
 
 ### Running CMake
 
+Run the CMake GUI. Specify _Where is the source code_ and _Where to build the binaries_, then run **Configure**.
+
 ![CMake configuration](images/cmake-config.png)
 
 
