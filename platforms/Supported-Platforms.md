@@ -1,5 +1,3 @@
-## Introduction
-
 ezEngine is developed primarily on Windows 10, using Visual Studio 2017 and 2019, typically in 64 Bit builds. As such this is the best tested and therefore most stable platform. The code uses C++ 11, 14 and 17 features, but only where broad compiler and platform support is available.
 
 
