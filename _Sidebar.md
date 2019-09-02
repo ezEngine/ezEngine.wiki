@@ -1,6 +1,6 @@
 [Home](home)
 
-[Getting Started](getting-started)
+[Getting Started](start/getting-started-overview)
 
 [What's New](releases/whats-new)
 
