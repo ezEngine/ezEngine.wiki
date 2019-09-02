@@ -8,15 +8,9 @@
 
 [Building ezEngine](Building-ezEngine)
 
-[CMake Configuration](CMake-Configuration)
+* [UWP Builds](UWP-Builds)
 
-[Using Vcpkg](Using-Vcpkg)
-
-[Build Prerequisites](Build-Prerequisites)
-
-[UWP Builds](UWP-Builds)
-
-[Building with Clang on Windows](Building-with-Clang-on-Windows)
+* [Building with Clang on Windows](Building-with-Clang-on-Windows)
 
 ---
 
