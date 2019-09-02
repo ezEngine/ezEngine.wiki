@@ -20,7 +20,7 @@ Once this step is done, you can use the *Vcpkg* options in CMake to install Qt a
 
 Run the CMake GUI. Specify _Where is the source code_ and _Where to build the binaries_, then run **Configure**. As a generator, pick Visual Studio 2017 x64 or 2019 x64.
 
-![CMake configuration](images/cmake-config.png)
+![CMake configuration](build/cmake-config.png)
 
 The screenshot above shows a common setup. Noteworthy are the following points:
 
