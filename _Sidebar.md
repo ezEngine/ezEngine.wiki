@@ -1,14 +1,14 @@
 [Home](home)
 
-[Getting Started](getting-started-overview)
+[Getting Started](Getting-Started)
 
-[What's New](releases/whats-new)
+[What's New](Whats-New)
 
 ---
 
-[Building ezEngine](build/overview)
+[Building ezEngine](Building-ezEngine)
 
-[Building the Code](building-the-code)
+[Build Setup](Build-Setup)
 
   * [UWP Builds](build/uwp)
 
@@ -16,7 +16,7 @@
 
 ---
 
-[API Documentation](api/documentation)
+[API Documentation](API-Documentation)
 
 ---
 
@@ -26,9 +26,9 @@
 
 ---
 
-[Supported Platforms](platforms/supported)
+[Supported Platforms](Supported-Platforms)
 
-[Third Party Code](thirdparty/overview)
+[Third Party Code](ThirdParty-Code)
 
 ---
 
