@@ -10,9 +10,11 @@ ezEngine is currently only distributed as source, there are no precompiled binar
 ### Prerequisites
 
 1. [CMake](https://cmake.org/) is used as the build system. Version 3.12 or newer is needed.
-1. (optional) ez supports PhysX 3.4. We have not yet upgraded to PhysX 4. Due to the license of PhysX 3.4, you will need to get and compile it yourself. Alternatively, you can use PhysX 4 (even through a [vcpkg](https://github.com/microsoft/vcpkg) integration in ez's CMake scripts directly, and then fix the PhysX 4 integration in ez yourself ;-)
+1. (optional) ez supports PhysX 3.4. We have not yet upgraded to PhysX 4. Due to the license of PhysX 3.4, you will need to get and compile it yourself. Alternatively, you can use PhysX 4 (even through a [vcpkg](https://github.com/microsoft/vcpkg) integration in ez's CMake scripts directly) and then fix the PhysX 4 integration in ez yourself ;-)
 1. (optional) ez supports [fmod](https://www.fmod.com/) for sound. If you want to enable fmod support, download the "Fmod Studio API 2.x installer" and install it.
 1. (optional) ez uses [Qt](https://www.qt.io/) for the editor and tools UIs. You can download it manually and point ez to its install directory, or you can use the [vcpkg](https://github.com/microsoft/vcpkg) option in the CMake GUI to automatically download (and build) Qt on your PC. Note that the latter will take some time (30 minutes or more).
+
+### Running CMake
 
 
 
