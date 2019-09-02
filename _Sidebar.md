@@ -2,6 +2,8 @@
 
 [Getting Started](getting-started)
 
+[Supported Platforms](platforms/supported)
+
 ---
 
 [Building the Code](building-the-code)
@@ -9,6 +11,10 @@
   * [UWP Builds](build/uwp)
 
   * [Building with Clang on Windows](build/clang-on-windows)
+
+---
+
+[Third Party Code](thirdparty/overview)
 
 ---
 
