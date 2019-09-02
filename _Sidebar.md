@@ -10,9 +10,15 @@
 
 [Build Setup](Build-Setup)
 
-  * [UWP Builds](build/uwp)
+[CMake Configuration](CMake-Configuration)
 
-  * [Building with Clang on Windows](build/clang-on-windows)
+[Using Vcpkg](Using-Vcpkg)
+
+[Build Prerequisites](Build-Prerequisites)
+
+[UWP Builds](UWP-Builds)
+
+[Building with Clang on Windows](Building-with-Clang-on-Windows)
 
 ---
 
