@@ -1,5 +1,3 @@
-## Introduction
-
 You can build ezEngine using the Clang front-end on Windows through Visual Studio. This can be useful to find and fix compilation errors and warnings, that do not happen with MSVC. However, as Clang support on Windows is still experimental, you may not be able to build a working executable.
 
 ## Using the CMake GUI
