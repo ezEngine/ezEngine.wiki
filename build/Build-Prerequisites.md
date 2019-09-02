@@ -1,5 +1,3 @@
-## Introduction
-
 We try to keep the number of prerequisites to build ezEngine as small as possible. However, the following software must be obtained and installed separately:
 
 ### CMake (mandatory)
