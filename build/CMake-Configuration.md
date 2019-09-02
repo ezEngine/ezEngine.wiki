@@ -1,6 +1,4 @@
-## Common Setup
-
-Run the CMake GUI. Specify *Where is the source code* and *Where to build the binaries*, then run **Configure**. As a generator, pick *Visual Studio 2017 x64* or *Visual Studio 2019 x64*.
+To generate a solution, run the CMake GUI. Specify *Where is the source code* and *Where to build the binaries*, then run **Configure**. As a generator, pick *Visual Studio 2017 x64* or *Visual Studio 2019 x64* (or one of the other [Supported Platforms](Supported-Platforms)).
 
 ![CMake configuration](build/cmake-config.png)
 
@@ -20,3 +18,4 @@ Checking *Advanced* in the CMake GUI will show additional options to configure t
 
 ## See Also
 * [Using Vcpkg](Using-Vcpkg)
+* [Supported Platforms](Supported-Platforms)
