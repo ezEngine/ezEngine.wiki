@@ -8,8 +8,6 @@
 
 [Building ezEngine](Building-ezEngine)
 
-[Build Setup](Build-Setup)
-
 [CMake Configuration](CMake-Configuration)
 
 [Using Vcpkg](Using-Vcpkg)
