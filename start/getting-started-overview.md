@@ -7,4 +7,4 @@ ezEngine is currently only distributed as source, there are no precompiled binar
 
 ## Building the Engine
 
-See [Building the Code](building-the-code) for details.
+See [Building the Code](build/build-overview) for details.
