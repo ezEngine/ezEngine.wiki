@@ -16,5 +16,6 @@ ezEngine is currently only distributed as source, there are no precompiled binar
 
 ### Running CMake
 
+![CMake configuration](images/cmake-config.png)
 
 
