@@ -2,9 +2,11 @@
 
 [Getting Started](getting-started)
 
-[Supported Platforms](platforms/supported)
+[What's New](releases/whats-new)
 
 ---
+
+[Building ezEngine](build/overview)
 
 [Building the Code](building-the-code)
 
@@ -13,6 +15,18 @@
   * [Building with Clang on Windows](build/clang-on-windows)
 
 ---
+
+[API Documentation](api/documentation)
+
+---
+
+#### Contributing
+
+
+
+---
+
+[Supported Platforms](platforms/supported)
 
 [Third Party Code](thirdparty/overview)
 
