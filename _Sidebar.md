@@ -1,6 +1,6 @@
 [Home](home)
 
-[Getting Started](start/getting-started-overview.md)
+[Getting Started](getting-started-overview)
 
 [What's New](releases/whats-new)
 
