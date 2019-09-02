@@ -39,4 +39,3 @@ Checking *Advanced* in the CMake GUI will show additional options to configure t
 ## Compile
 
 Compiling the entire solution with editor, unit tests and samples takes around 5 minutes. The dependencies are set up such that only building, e.g. the *Editor* project will include all requirements, though.
-
