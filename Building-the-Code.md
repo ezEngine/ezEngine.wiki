@@ -5,6 +5,17 @@
 1. (optional) ez supports [fmod](https://www.fmod.com/) for sound. If you want to enable fmod support, download the "Fmod Studio API 2.x installer" and install it.
 1. (optional) ez uses [Qt](https://www.qt.io/) for the editor and tools UIs. You can download it manually and point ez to its install directory, or you can use the [vcpkg](https://github.com/microsoft/vcpkg) option in the CMake GUI to automatically download (and build) Qt on your PC. Note that the latter will take some time (30 minutes or more).
 
+### Using Vcpkg for Dependencies
+
+ezEngine includes most dependencies directly in the repository to reduce setup burdens. However, a few dependencies still have to be acquired externally. To make this as easy as possible, ez can (optionally) leverage [Vcpkg](https://github.com/microsoft/vcpkg).
+
+There are two ways to install Vcpkg for ez:
+
+1. **Fully automatic:** Run **InstallVcpkg.bat** from the top-level ez directory. This will git clone Vcpkg automatically for you and set up the environment variable **VCPKG_ROOT** accordingly.
+1. **Manually:** You can also install Vcpkg manually as you prefer and then just set the environment variable **VCPKG_ROOT** to your custom installation folder.
+
+Once this step is done, you can use the *Vcpkg* options in CMake to install Qt and PhysX (see below).
+
 ## Running CMake
 
 Run the CMake GUI. Specify _Where is the source code_ and _Where to build the binaries_, then run **Configure**. As a generator, pick Visual Studio 2017 x64 or 2019 x64.
