@@ -2,7 +2,13 @@
 
 [Getting Started](getting-started)
 
+---
+
 [Building the Code](building-the-code)
+
+  * [UWP Builds](build/uwp)
+
+  * [Building with Clang on Windows](build/clang-on-windows)
 
 ---
 
