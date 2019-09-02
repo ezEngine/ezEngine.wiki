@@ -32,6 +32,10 @@ The screenshot above shows a common setup. Noteworthy are the following points:
 
 Once you have configured everything, run **Generate** and then **Open Project**.
 
+### Advanced CMake Options
+
+Checking *Advanced* in the CMake GUI will show additional options to configure the ez build. These are mostly used to remove specific 3rd party code (and all dependent features). This is particularly helpful, if you want to build ez on a platform on which one of the dependencies may not compile.
+
 ## Compile
 
 Compiling the entire solution with editor, unit tests and samples takes around 5 minutes. The dependencies are set up such that only building, e.g. the *Editor* project will include all requirements, though.
