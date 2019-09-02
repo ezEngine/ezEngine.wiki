@@ -4,15 +4,7 @@
 
 [What's New](Whats-New)
 
----
-
 [Building ezEngine](Building-ezEngine)
-
-* [UWP Builds](UWP-Builds)
-
-* [Building with Clang on Windows](Building-with-Clang-on-Windows)
-
----
 
 [API Documentation](API-Documentation)
 
