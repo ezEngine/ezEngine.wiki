@@ -4,4 +4,4 @@ ezEngine is a free C++ game engine. It is built from the ground up for performan
 
 # Getting Started
 
-See the [Getting Started](Getting Started) page for details.
+See the [Getting-Started](Getting Started) page for details.
