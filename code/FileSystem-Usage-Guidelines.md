@@ -28,7 +28,7 @@ ezEngine often uses memory streams to store incoming data for fast access later.
 
 ezEngine comes with a variety of stream implementations:
 
-  * __Compressed Streams__: Through ezCompressedStreamReaderZstd and ezCompressedStreamWriterZstd you can easily add zip compression to your data streams. These classes take another stream as input or output, so you can pass it a file or memory stream to work upon.
+  * __Compressed Streams__: Through ezCompressedStreamReaderZstd and ezCompressedStreamWriterZstd you can easily add compression to your data streams. These classes take another stream as input or output, so you can pass it a file or memory stream to work upon.
   * __Chunk Streams__: A chunk stream is basically a stream that is divided into distinct parts which are fully separated from each other. This allows to handle one stream (e.g. a file) as if it were actually multiple streams, which is useful when you want to package multiple files into one. The useful feature of these streams is that code often reads a stream until it ends (e.g. nothing more can be read). When you package multiple files into one stream, this behavior can end badly. A chunk stream enables you to prevent code from reading further than a specific point (a virtual 'end-of-stream' position).
   Chunk formats are also useful when you only want to read or update certain parts of a file, without knowing how the rest of the file format works. This is possible because the size of each chunk is stored in the stream which allows to skip or read an entire chunk and pass it through.
   
@@ -125,7 +125,8 @@ If you want to implement your own data directory type, please have a look at ezD
 Setting up the file system is very easy to do, once you know what is involved and why. The most basic configuration looks like this:
 
     // register a factory that can handle simple folders
-    ezFileSystem::RegisterDataDirectoryFactory(ezDataDirectory::FolderType::Factory);
+    // this is actually already done automatically through the ezStartup system
+    // ezFileSystem::RegisterDataDirectoryFactory(ezDataDirectory::FolderType::Factory);
     
     // mount the application directory (where the binary is located) as a data directory
     ezFileSystem::AddDataDirectory(ezOSFile::GetApplicationDirectory());
