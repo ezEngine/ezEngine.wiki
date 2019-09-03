@@ -10,10 +10,12 @@ ez supports [fmod](https://www.fmod.com/) for sound. If you want to enable fmod 
 
 ### Qt (optional)
 
-ez uses [Qt](https://www.qt.io/) for the editor and tools UIs. You can download it manually and point ez to its install directory, or you can use the [Vcpkg option](Using-Vcpkg) in the CMake GUI to automatically download (and build) Qt on your PC. Note that the latter will take some time (30 minutes or more).
+ez uses [Qt](https://www.qt.io/) for the editor and tools UIs. You can [download it manually](https://www.qt.io/download-qt-installer) and point ez to its install directory, or you can use the [Vcpkg option](Using-Vcpkg) in the CMake GUI to automatically download (and build) Qt on your PC. Note that the latter will take some time (30 minutes or more).
 
 ## See Also
 
 * [CMake](https://cmake.org/)
 * [Using Vcpkg](Using-Vcpkg)
 * [CMake Configuration](CMake-Configuration)
+* [Qt](https://www.qt.io)
+* [Qt Installer](https://www.qt.io/download-qt-installer)
