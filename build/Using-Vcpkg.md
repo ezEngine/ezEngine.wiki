@@ -1,4 +1,12 @@
-ezEngine includes most code dependencies directly in the repository to reduce the setup and maintenance burden. However, a few dependencies still have to be acquired externally. To make this easier, ez can (optionally) leverage [Vcpkg](https://github.com/microsoft/vcpkg).
+ezEngine includes most code dependencies directly in the repository to reduce the setup and maintenance burden. However, a few dependencies still have to be acquired externally. To make this easier, the build system can (optionally) leverage [Vcpkg](https://github.com/microsoft/vcpkg).
+
+
+***
+
+**Note:** At the moment only Qt can be acquired through Vcpkg and it may be preferable to install that through other means (ie. the Qt installer). Therefore using Vcpkg is mostly of interest for people who already use it for other projects anyway.
+
+***
+
 
 There are two ways to install Vcpkg for ez: manually or automatically.
 
