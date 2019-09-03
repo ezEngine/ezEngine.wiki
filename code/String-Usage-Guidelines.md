@@ -2,7 +2,7 @@ All strings in the ezEngine are Utf8 encoded. As such they are accessible as sim
 However, one has to be very careful to distinguish between the "Element Count" (the number of bytes in the string) and the "Character Count".
 Utf8 is a variable length encoding, which means that all ASCII characters (the first 127 characters in the ANSI set) are encoded with one byte.
 Everything else can take between two and four bytes per character.
-As such it is very dangerous to apply an algorithm to every byte in a string, as it might actually need to be aware of the individual characters.
+Therefore it is very dangerous to apply an algorithm to every byte in a string, as it might actually need to be aware of the individual characters.
 
 Therefore all the string classes provide lots of high-level functionality for modifying the strings, which take care of these things internally.
 On the other hand, direct access to the char array is not granted, to ensure the encoding does not get corrupted.
