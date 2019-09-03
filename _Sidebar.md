@@ -8,6 +8,10 @@
 
 [API Documentation](API-Documentation)
 
+[Coding Guidelines](Coding-Guidelines)
+
+[Tools](Tools)
+
 ---
 
 #### Contributing
