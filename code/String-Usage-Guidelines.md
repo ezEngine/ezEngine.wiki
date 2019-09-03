@@ -41,7 +41,7 @@ When you need to modify or build strings, use `ezStringBuilder`.
 
 `ezStringBuilder` provides a large set of functions to easily modify strings. It includes a set of dedicated 'path functions' for working with paths (to prevent duplicate slashes, extract certain information etc.).
 
-`ezStringBuilder` uses an internal cache of 256 bytes, which is allocated on the stack. That means working with local `ezStringBuilders` is very efficient, as usually no memory allocations are required, unless you build very long strings.
+`ezStringBuilder` uses an internal cache of 128 bytes, which is allocated on the stack. That means working with local `ezStringBuilders` is very efficient, as usually no memory allocations are required, unless you build very long strings.
 
 That in turn means, that you should never use `ezStringBuilders` for storage, as they will waste a lot of memory. `ezStringBuilders` should nearly always be local variables with a short life span.
 
