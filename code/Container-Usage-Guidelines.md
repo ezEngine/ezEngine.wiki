@@ -147,4 +147,6 @@ The `ezHashTable` is optimized for very fast lookup, which should typically be a
 `ezHashTable` may relocate its internal memory, which means iterators to its elements may not stay valid when the table is modified.
 Make sure to `Reserve` how much elements you probably will put into the `ezHashTable`, to ensure fewer reallocations, but also to avoid hash-collisions and thus to improve overall performance.
 
+## See Also
 
+* [Coding Guidelines](Coding-Guidelines)
