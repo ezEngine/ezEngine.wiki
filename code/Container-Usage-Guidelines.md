@@ -150,3 +150,4 @@ Make sure to `Reserve` how much elements you probably will put into the `ezHashT
 ## See Also
 
 * [Coding Guidelines](Coding-Guidelines)
+* [String Usage Guidelines](String-Usage-Guidelines)
