@@ -89,6 +89,8 @@ A library to generate navigation meshes from arbitrary 3D geometry.
 ## RenderDoc
 
 Link: [https://renderdoc.org](https://renderdoc.org)
+
+Compile switch: **currently none (TODO)**
   
 RenderDoc is a free MIT licensed stand-alone graphics debugger. The ezRenderDocPlugin enables full control over taking RenderDoc snapshots from within the engine.
 
