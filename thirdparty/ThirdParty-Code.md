@@ -20,7 +20,7 @@ Used by ezImage and the ezTexConv tool for GPU-enabled block compression.
 
 ## Duktape
 
-Link: [https://duktape.org/](https://duktape.org/)
+Link: [https://duktape.org](https://duktape.org)
 
 Compile switch: **EZ_3RDPARTY_DUKTAPE_SUPPORT**
 
