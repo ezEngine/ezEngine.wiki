@@ -11,3 +11,7 @@ If you need up-to-date source documentation, you can easily generate the Doxygen
 ## readthedocs.org
 
 We tried setting up an automated build for the documentation over at [readthedocs.org](https://readthedocs.org), but where not happy with what we achieved. If you want to give it a try yourself, feel free to do so.
+
+## See Also
+
+* [Doxygen](http://www.doxygen.nl/index.html)
