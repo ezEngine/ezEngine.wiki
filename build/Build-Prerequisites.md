@@ -19,3 +19,4 @@ ez uses [Qt](https://www.qt.io/) for the editor and tools UIs. You can [download
 * [CMake Configuration](CMake-Configuration)
 * [Qt](https://www.qt.io)
 * [Qt Installer](https://www.qt.io/download-qt-installer)
+* [Fmod](https://www.fmod.com)
