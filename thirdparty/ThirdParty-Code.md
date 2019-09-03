@@ -10,7 +10,7 @@ Open Asset Import Library, a portable Open Source library to import various well
 
 Link: [https://github.com/ocornut/imgui](https://github.com/ocornut/imgui)
 
-Library for easy debug GUIs. MIT license. Also uses several files from [stb](https://github.com/nothings/stb)
+A nice library for easily creating ingame GUIs.
 
 ## DirectXTex
 
