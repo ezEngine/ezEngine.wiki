@@ -8,7 +8,7 @@ The screenshot above shows a common setup. Noteworthy are the following points:
 
 * **EZ_BUILD_FMOD** Enable this, if you want to add fmod sound support to your build. You need to have the fmod prerequisites installed for this to work.
 
-* **EZ_BUILD_PHYSX** Enable this, if you want to add NVidia PhysX support to your build. Once enabled, the next run of "Configure" will display that **EZ_PHYSX_DIR** is not set and you will need to fill that out with the path to your installation of PhysX. Alternatively, you can enable **EZ_VCPKG_INSTALL_PHYSX**. This will automatically install PhysX 4 through Vcpkg, which is, however, as far as you will get, the PhysX 4 port is currently not finished.
+* **EZ_BUILD_PHYSX** Enable this, if you want to add NVidia PhysX support to your build. Once enabled, the next run of "Configure" will automatically download PhysX binaries and set the **EZ_PHYSX_SDK** variable accordingly.
 
 Once you have configured everything, run **Generate** and then **Open Project**.
 
