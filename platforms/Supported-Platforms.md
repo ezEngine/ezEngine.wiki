@@ -5,10 +5,8 @@ ezEngine is developed primarily on Windows 10, using Visual Studio 2017 and 2019
 
 ### Supported Versions
 
-* Windows 7 (not tested)
-* Windows 8 (not tested)
-* Windows 8.1 (not tested)
-* Windows 10
+* Windows 10 (Desktop)
+* Windows 10 [UWP builds](UWP-Builds)
 
 ### Compilers
 
@@ -16,11 +14,6 @@ ezEngine is developed primarily on Windows 10, using Visual Studio 2017 and 2019
 * Visual Studio 2017 64 Bit
 * Visual Studio 2019 32 Bit
 * Visual Studio 2019 64 Bit
-
-
-## Windows UWP
-
-Windows 10 [UWP builds](UWP-Builds) are supported.
 
 ## Windows Clang
 
