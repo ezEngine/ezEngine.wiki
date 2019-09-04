@@ -1,8 +1,7 @@
 This document gives an overview of the functionality that ezEngine provides and how the most important libraries are structured.
 
 
-Library Structure
------------------
+## Library Structure
 
 ezEngine is divided into multiple libraries that provide different functionality.
 
@@ -23,8 +22,7 @@ In general the most interesting libraries to look at are **Foundation**, **Core*
   
   
 
-Library Overview: Foundation
-----------------------------
+## Library Overview: Foundation
 
 The Foundation library contains all the 'low-level' code that is used throughout the engine.
 
@@ -94,11 +92,10 @@ In **Foundation\\Reflection** you will find the reflection system of ezEngine. T
 
 
 
-Library Overview: Core
-----------------------
+## Library Overview: Core
+
 
 In **Core** you will find the core engine infrastructure.
-
 
 In **Core\\Application** you can find code to more easily set up your application loop in a platform independent way.
 
@@ -113,11 +110,9 @@ In **Core\\Scripting** you can find ezLuaWrapper that allows to easily work with
 In **Core\\World** you will find the game object system. ezGameObject is the class to use to manage entities, ezComponent is the base component class that allows to implement and attach components to your entities. All entities belong to an instance of ezWorld, which represents your scene graph.
 
 
-Library Overview: GameEngine
----------------------------
+## Library Overview: GameEngine
 
 In **GameEngine** you will find all the high-level code needed in a game engine.
-
 
 **GameEngine\\Console** contains code for a Quake-like ingame console that can be used for changing the game configuration (through ezCVar or custom functions) and to see the ezLog output.
 
@@ -129,20 +124,17 @@ In **GameEngine\\GameState** you find ezGameState, which is the most important c
 
 **GameEngine\\Prefabs** contains the code to work with prefabs.
 
-Library Overview: Texture
--------------------------
+
+## Library Overview: Texture
 
 In **Texture** you will find various things related to working with images and textures.
-
 
 In **Texture\\Image** you will find ezImage which can be used to read, write and convert images from various formats.
 
 
-Library Overview: Utilities
----------------------------
+## Library Overview: Utilities
 
 In **Utilities** you will find various different things that may be useful, but are not used by the general engine runtime. They may be used by some tool or by a sample game, though.
-
 
 **Utilities\\DataStructures** contains data structures that are too engine specific. Here you will find things such as octree and quadtree implementations (ezDynamicOctree).
 
@@ -150,3 +142,5 @@ In **Utilities** you will find various different things that may be useful, but 
 
 **Utilities\\PathFinding** contains functionality to do path searches on graphs and simple nav-mesh generation for 2D grids.
 
+## See Also
+* [Coding Guidelines](Coding-Guidelines)
