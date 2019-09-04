@@ -1,6 +1,3 @@
-Permutation Variables {#PermutationVars}
-============
-
 Permutation variables are global variables set either through C++ code or exposed through materials. The value of a permutation variable at the time of a drawcall affects which permutation of a shader is used for rendering.
 
 Permutation variables allow to create different variants of the same shader, without creating different shader files. Since their state is global, they decouple the decision which shader to use from the code that actually has this information at hand.
@@ -12,8 +9,7 @@ Permutation variables solve this problem by creating different variants of the s
 In shader code, permutation variables are exposed as #define'd preprocessor variables and therefore can be evaluated like any other preprocessor directive.
 
 
-The Shader Permutations Section
--------------------------------
+## The Shader Permutations Section
 
 Each shader is made up of several **sections**.
 
@@ -52,16 +48,14 @@ VS_OUT main(VS_IN Input)
 In the **[PERMUTATIONS]** section the shader author has to list all permutation variables that are going to be evaluated inside the shader code. If a variable is used without being mentioned in this section, your shader might compile and work, but the result will always be the same.
 
 
-ezPermVar Files
--------------
+## ezPermVar Files
 
 Every permutation variable must be defined in a file that has the exact name of the permutation variable and the .ezPermVar extension.
 
 All ezPermVar files must reside in a specific subfolder in any data directory. By default the subfolder is **"Shaders/PermutationVars"**.
 
 
-bool Permutation variables
---------------------------
+## bool Permutation variables
 
 The definition of a boolean permutation variable in its ezPermVar file simply looks like this:
 
@@ -83,8 +77,7 @@ In C++ code the variable is set like this:
 ezRenderContext::SetShaderPermutationVariable("TWO_SIDED", "TRUE");
 ```
 
-enum Permutation Variables
---------------------------
+## enum Permutation Variables
 
 Enum permutation variables allow to use more than two permutation values and they can have more descriptive names.
 
@@ -118,8 +111,7 @@ ezRenderContext::SetShaderPermutationVariable("BLEND_MODE", "MASKED");
 ```
 
 
-Exposing Permutations to materials
-----------------------------------
+## Exposing Permutations to materials
 
 By default permutation variables do not show up in materials and therefore cannot be manually specified by artists. If you want a variable to show up, simply list it in the **[MATERIALPARAMETER]** section:
 
@@ -131,3 +123,6 @@ Permutation ALPHATEST;
 ```
 
 The type (bool or enum) and the available values are automatically read from the ezPermVar file that defines the variable and will show up in the material properties accordingly.
+
+## See Also
+* [Rendering](Rendering)
