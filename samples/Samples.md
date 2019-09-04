@@ -6,7 +6,6 @@ Some samples may come purely as data (editor projects). Other samples require cu
 
 1. [Sample Game Plugin](Sample-Game-Plugin)
 1. [RTS Game Plugin](RTS-Game-Plugin)
-1. [Stochastic Rendering Plugin](Stochastic-Rendering-Plugin)
 
 ## See Also
 * [Tools](Tools)
