@@ -6,13 +6,20 @@
 
 [Building ezEngine](Building-ezEngine)
 
+[Tools](Tools)
+
+[Samples](Samples)
+
+---
+
+#### Code
+
 [API Documentation](API-Documentation)
 
 [Coding Guidelines](Coding-Guidelines)
 
-[Tools](Tools)
+[Rendering](Rendering)
 
-[Samples](Samples)
 
 ---
 
