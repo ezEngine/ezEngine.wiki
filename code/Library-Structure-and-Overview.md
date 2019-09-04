@@ -8,7 +8,7 @@ ezEngine is divided into multiple libraries that provide different functionality
 
 The most basic and also largest library is **Foundation**. It contains all the basic functionality on which the rest of the engine is built. **Foundation** is meant to be application agnostic. All its features can be used in any kind of application. Most of the platform abstractions are implemented here.
 
-Foundation itself only depends on the **ThirdParty** library, which contains all the third party code that is used in ez.
+Foundation itself only depends on various third-party libraries.
 
 The **Core** library is built on top of Foundation. This library contains engine specific features, such as the Game Object system. **Core** is where most of the actual engine infrastructure is implemented.
 
