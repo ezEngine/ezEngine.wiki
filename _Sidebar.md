@@ -1,7 +1,5 @@
 [Home](home)
 
-[Getting Started](Getting-Started)
-
 [What's New](Whats-New)
 
 [Building ezEngine](Building-ezEngine)
