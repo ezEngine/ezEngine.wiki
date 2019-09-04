@@ -1,6 +1,3 @@
-Shader Debugging {#ShaderDebugging}
-============
-
 To debug a shader, one can configure a shader such that the shader compiler includes debugging information. To do so, include **DEBUG** as a platform in the **[PLATFORMS]** section of the shader:
 
 ```{.c}
@@ -31,3 +28,5 @@ VS_OUT main(VS_IN Input)
     ...
 ```
 
+## See Also
+* [Rendering](Rendering)
