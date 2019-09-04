@@ -17,5 +17,4 @@ Once you have configured everything, run **Generate** and then **Open Project**.
 Checking *Advanced* in the CMake GUI will show additional options to configure the ez build. These are mostly used to remove specific 3rd party code (and all dependent features). This is particularly helpful, if you want to build ez on a platform on which one of the dependencies may not compile.
 
 ## See Also
-* [Using Vcpkg](Using-Vcpkg)
 * [Supported Platforms](Supported-Platforms)
