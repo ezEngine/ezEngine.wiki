@@ -1,6 +1,3 @@
-Render State {#RenderState}
-============
-
 The state of the rendering pipeline can only be set through shaders. There is no way to change the state of the rendering pipeline, other than to select a specific shader which includes that specific state.
 
 Use **Shader Permutations** to create variants of a shader. Each variant may incorporate a different render state. By setting shader permutation variables at runtime you select the specific shader variant (permutation) and thus also get its render state.
@@ -8,8 +5,7 @@ Use **Shader Permutations** to create variants of a shader. Each variant may inc
 This design follows what rendering APIs such as DirectX 12 and Vulkan require.
 
 
-The Shader Render State Section
--------------------------------
+## The Shader Render State Section
 
 Each shader is made up of several **sections**.
 
@@ -44,8 +40,7 @@ VS_OUT main(VS_IN Input)
 The render pipeline state associated with the shader is defined in the **[RENDERSTATE]** section. It may use permutation variables just like the shader code. To have different state for different permutations, use standard C preprocessor syntax.
 
 
-Render States
--------------
+## Render States
 
 The following variables are available in the **[RENDERSTATE]** section. Simply overwrite them with the desired value.
 
@@ -317,7 +312,8 @@ The following variables exist with suffix 0 to 7. If **IndependentBlend** is dis
   * int **WriteMask** = 255
 
 
-
+## See Also
+* [Rendering](Rendering)
 
 
 
