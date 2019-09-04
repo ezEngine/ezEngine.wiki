@@ -12,6 +12,8 @@
 
 [Tools](Tools)
 
+[Samples](Samples)
+
 ---
 
 #### Contributing
