@@ -4,7 +4,7 @@ To generate a solution, run the CMake GUI. Specify *Where is the source code* an
 
 The screenshot above shows a common setup. Noteworthy are the following points:
 
-* **EZ_ENABLE_QT_SUPPORT** Disable this setting, if you want to compile ez without Qt. This will remove all editor code and several tools from the final solution. The default is "on" and when enabled you need to _either_ set **EZ_QT_DIR** to a folder in which your own installation of Qt resides, _or_ you need to check **EZ_VCPKG_INSTALL_QT**, which will automatically download and compile the latest Qt version on your PC.
+* **EZ_ENABLE_QT_SUPPORT** Disable this setting, if you want to compile ez without Qt. This will remove all editor code and several tools from the final solution. The default is "on". When possible the ez CMake scripts will automatically download Qt libraries and set everything up for you. On configurations for which we do not support fully automatic setup, you need to install Qt manually and then set set **EZ_QT_DIR** to its installation folder.
 
 * **EZ_BUILD_FMOD** Enable this, if you want to add fmod sound support to your build. You need to have the fmod prerequisites installed for this to work.
 
