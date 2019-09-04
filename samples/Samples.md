@@ -1,0 +1,12 @@
+Sample data is mostly stored in the [Content](https://github.com/ezEngine/content) git sub-module. If any data is missing, make sure your git sub-module is updated (`git submodule update`).
+
+Some samples may come purely as data (editor projects). Other samples require custom code. Sample code is generally only available if the CMake build switch **EZ_BUILD_SAMPLES** is set. Make sure to compile all sample projects, if you want to try them out.
+
+## Available Samples
+
+1. [Sample Game Plugin](Sample-Game-Plugin)
+1. [RTS Game Plugin](RTS-Game-Plugin)
+1. [Stochastic Rendering Plugin](Stochastic-Rendering-Plugin)
+
+## See Also
+* [Tools](Tools)
