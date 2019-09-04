@@ -78,6 +78,14 @@ Compile switch: **EZ_BUILD_PHYSX**
 
 NVIDIA PhysX is used to provide collision detection, physics simulation, character controllers and other interactions.
 
+## Qt 5
+
+Link: [https://www.qt.io](https://www.qt.io)
+
+Compile switch: **EZ_ENABLE_QT_SUPPORT**
+
+Used for all desktop GUI code in the editor and tools.
+
 ## Recast
 
 Compile switch: **EZ_3RDPARTY_RECAST_SUPPORT**
