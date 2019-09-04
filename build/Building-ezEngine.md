@@ -11,6 +11,5 @@
 
 ## See Also
 * [Getting Started](Getting-Started)
-* [Using Vcpkg](Using-Vcpkg)
 * [Build Prerequisites](Build-Prerequisites)
 * [CMake Configuration](CMake-Configuration)
