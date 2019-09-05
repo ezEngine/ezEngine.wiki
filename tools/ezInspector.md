@@ -1,5 +1,7 @@
 ezInspector is a tool to monitor some internal state of an application. It helps observing how the application operates, which resources it accesses and why it might behave as it does.
 
+![ezInspector](tools/ezInspector.jpg)
+
 The current version allows to monitor the following data:
 
   * __Log__: The Log panel displays all the log messages. It allows to filter by severity and search by keywords.
