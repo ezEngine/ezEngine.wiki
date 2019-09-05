@@ -1,4 +1,4 @@
-The **Testing Chamber Project** is an editor-only project (no sample code required) that shows various features of the engine. It is a good starting point to play around with and get to know the editor.
+The **Testing Chambers Project** is an editor-only project (no sample code required) that shows various features of the engine. It is a good starting point to play around with and get to know the editor.
 
 ![Testing Chamber](samples/TC0.jpg)
 ![Testing Chamber](samples/TC1.jpg)
