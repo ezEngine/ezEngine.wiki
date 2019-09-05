@@ -1,5 +1,10 @@
 The **RTS Game Plugin** is a more complex example of how to write a plugin that adds custom components and game logic.
 
+![RTS1](samples/RTS1.jpg)
+![RTS2](samples/RTS2.jpg)
+![RTS3](samples/RTS3.jpg)
+![RTS4](samples/RTS4.jpg)
+
 **Note:** The project is only available when the solution is built with **EZ_BUILD_SAMPLES** activated.
 
 
