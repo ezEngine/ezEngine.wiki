@@ -4,6 +4,7 @@ Some samples may come purely as data (editor projects). Other samples require cu
 
 ## Available Samples
 
+1. [Testing Chambers](Testing-Chambers)
 1. [Sample Game Plugin](Sample-Game-Plugin)
 1. [RTS Game Plugin](RTS-Game-Plugin)
 1. [LineCount Sample](LineCount-Sample)
