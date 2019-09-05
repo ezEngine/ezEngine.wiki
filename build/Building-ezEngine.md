@@ -17,6 +17,6 @@ ezEngine is currently only distributed as source, there are no precompiled binar
 * [Building with Clang on Windows](Building-with-Clang-on-Windows)
 
 ## See Also
-* [Getting Started](Getting-Started)
+* [Supported Platforms](Supported-Platforms)
 * [Build Prerequisites](Build-Prerequisites)
 * [CMake Configuration](CMake-Configuration)
