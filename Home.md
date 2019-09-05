@@ -8,4 +8,6 @@ ezEngine is a free C++ game engine. It is built from the ground up for performan
 
 ![Asteroids](samples/Asteroids1.jpg)
 
+![ezInspector](tools/ezInspector.jpg)
+
 ![Testing Chamber](samples/TC1.jpg)
