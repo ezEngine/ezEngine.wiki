@@ -5,9 +5,6 @@ The **RTS Game Plugin** is a more complex example of how to write a plugin that 
 ![RTS3](samples/RTS3.jpg)
 ![RTS4](samples/RTS4.jpg)
 
-**Note:** The project is only available when the solution is built with **EZ_BUILD_SAMPLES** activated.
-
-
 ## Project
 
 The editor project belonging to this sample can be found under *Data/Samples/RTS*.
@@ -17,6 +14,8 @@ Further usage instructions are listed by the game UI.
 
 
 ## Code
+
+**Note:** The code project is only available when the solution is built with **EZ_BUILD_SAMPLES** activated.
 
 The code shows how to use a custom ezGameState for high-level game logic, as well as a number of custom ezComponent classes for various different game elements.
 
