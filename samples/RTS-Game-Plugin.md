@@ -8,7 +8,7 @@ The **RTS Game Plugin** is a more complex example of how to write a plugin that 
 **Note:** The project is only available when the solution is built with **EZ_BUILD_SAMPLES** activated.
 
 
-##Project
+## Project
 
 The editor project belonging to this sample can be found under *Data/Samples/RTS*.
 
