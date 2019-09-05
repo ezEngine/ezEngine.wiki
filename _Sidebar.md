@@ -1,6 +1,6 @@
 [Home](home)
 
-[What's New](Whats-New)
+[What's New](What's-New)
 
 [Building ezEngine](Building-ezEngine)
 
