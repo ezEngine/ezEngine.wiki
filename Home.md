@@ -2,12 +2,21 @@ ezEngine is a free C++ game engine. It is built from the ground up for performan
 
 ## Screenshots
 
+ezEditor:
+
 ![ezEditor](editor/ezEditor.jpg)
+
+![Testing Chamber](samples/TC1.jpg)
+
+RTS Sample:
 
 ![RTS1](samples/RTS1.jpg)
 
+Asteroids Sample:
+
 ![Asteroids](samples/Asteroids1.jpg)
+
+ezInspector:
 
 ![ezInspector](tools/ezInspector.jpg)
 
-![Testing Chamber](samples/TC1.jpg)
