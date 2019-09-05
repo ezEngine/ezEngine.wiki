@@ -10,7 +10,7 @@ For up-to-date information how to use the ArchiveTool, please look at `ArchiveTo
 
 ## Editor
 
-See [ezEditor](ezEditor)
+See [ezEditor](ezEditor).
 
 ## FileServe
 
