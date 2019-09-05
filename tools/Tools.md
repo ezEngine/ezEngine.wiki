@@ -8,6 +8,10 @@ The ArchiveTool can also be used to extract existing archives.
 
 For up-to-date information how to use the ArchiveTool, please look at `ArchiveTool.cpp`.
 
+## Editor
+
+See [ezEditor](ezEditor)
+
 ## FileServe
 
 This is the GUI front-end and the server of the file-serving functionality. It is used to stream project data over a network to a connected (mobile) device.
