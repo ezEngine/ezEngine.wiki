@@ -6,6 +6,10 @@ Some samples may come purely as data (editor projects). Other samples require cu
 
 1. [Sample Game Plugin](Sample-Game-Plugin)
 1. [RTS Game Plugin](RTS-Game-Plugin)
+1. [LineCount Sample](LineCount-Sample)
+1. [Computes Shader Histogram Sample](Computes-Shader-Histogram-Sample)
+1. [TextureSample](TextureSample)
+1. [ShaderExplorer Sample](ShaderExplorer-Sample)
 
 ## See Also
 * [Tools](Tools)
