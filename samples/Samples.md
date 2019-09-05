@@ -6,7 +6,7 @@ Some samples may come purely as data (editor projects). Other samples require cu
 
 1. [Testing Chambers](Testing-Chambers)
 1. [Sample Game Plugin](Sample-Game-Plugin)
-1. [Asteroids](Asteroids)
+1. [Asteroids Sample](Asteroids-Sample)
 1. [RTS Game Plugin](RTS-Game-Plugin)
 1. [LineCount Sample](LineCount-Sample)
 1. [Computes Shader Histogram Sample](Computes-Shader-Histogram-Sample)
