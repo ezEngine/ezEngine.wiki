@@ -4,6 +4,8 @@
 
 [Building ezEngine](Building-ezEngine)
 
+[ezEditor](ezEditor)
+
 [Tools](Tools)
 
 [Samples](Samples)
@@ -25,11 +27,6 @@
 
 
 
----
-
-[Supported Platforms](Supported-Platforms)
-
-[Third Party Code](ThirdParty-Code)
 
 ---
 
