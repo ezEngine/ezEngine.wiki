@@ -1,6 +1,6 @@
 The **TextureSample** demonstrates the streaming functionality of the resource manager. It does so by creating a custom resource loader, which provides the engine with a sheer endless amount of textures.
 
-![TextureSampleTextureSample.jpg)
+![TextureSample.jpg)
 
 ## Prerequisites
 
