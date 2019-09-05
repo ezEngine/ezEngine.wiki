@@ -1,7 +1,6 @@
 The **LineCount Sample** is a command line application that counts the lines in source code and prints out some statistics.
 
 ![LineCount1](samples/LineCount1.jpg)
-![LineCount2](samples/LineCount2.jpg)
 
 ## Prerequisites
 
