@@ -1,4 +1,4 @@
-
+![ezEditor](editor/ezEditor.jpg)
 
 
 ## Compiling
