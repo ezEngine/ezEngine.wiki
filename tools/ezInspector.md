@@ -21,6 +21,8 @@ The current version allows to monitor the following data:
 
 ## Setting up your game to support ezInspector
 
+**Note:** None of this setup is required when you use ezGameApplication as your application base class, or even better, your game only implements an ezGameState and is run directly through ezPlayer.
+
 The inspection functionality is implemented in the ezInspectorPlugin plugin, so you need to have that compiled.
 
 In your application you can then either simply always link against that plugin to activate the functionality, or you can load it dynamically at runtime.
