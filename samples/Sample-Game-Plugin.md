@@ -1,5 +1,7 @@
 The **SampleGamePlugin** demonstrates the basics of how to build a custom plugin for game code that can run both in a stand-alone application (such as *ezPlayer*) as well as inside the editor.
 
+## Prerequisites
+
 **Note:** The project is only available when the solution is built with **EZ_BUILD_GAMES** activated.
 
 ## GameState
