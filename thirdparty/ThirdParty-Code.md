@@ -4,6 +4,8 @@ This page lists which third party code and data is used by ez.
 
 Link: [http://www.assimp.org](http://www.assimp.org)
 
+Compile switch: None (hard dependency for the asset processing)
+
 Open Asset Import Library, a portable Open Source library to import various well-known 3D model formats in a uniform manner.
 
 ## Dear Imgui
@@ -17,6 +19,8 @@ A nice library for easily creating ingame GUIs.
 ## DirectXTex
 
 Link: [https://github.com/Microsoft/DirectXTex](https://github.com/Microsoft/DirectXTex)
+
+Compile switch: Currently none
 
 Used by ezImage and the ezTexConv tool for GPU-enabled block compression.
 
@@ -56,6 +60,8 @@ ez has an integration for the Fmod sound system. However, you need to download t
 
 Link: [https://github.com/JCash/voronoi/blob/dev/src/jc_voronoi.h](https://github.com/JCash/voronoi/blob/dev/src/jc_voronoi.h)
 
+Compile switch: None
+
 A fast single file 2D voronoi diagram generator. Used by ezBreakableSheetComponent.
 
 ## Lua
@@ -69,6 +75,8 @@ The Lua scripting language. Can be used directly or through ezLuaWrapper for eas
 ## Mikktspace
 
 Link: [http://mmikkelsen3d.blogspot.ie](http://mmikkelsen3d.blogspot.ie)
+
+Compile switch: None (hard dependency for the asset processing)
 
 Tangent space generation code by Morten S. Mikkelsen. See https://wiki.blender.org/index.php/Dev:Shading/Tangent_Space_Normal_Maps for more information. It is used by ezGeometry.
 
@@ -122,17 +130,23 @@ Icons from this set are used by the tools.
 
 Link: [https://github.com/nothings/stb](https://github.com/nothings/stb)
 
+Compile switch: None
+
 Public domain licensed code by Sean Barrett. Used by ezImage to read and write some of the supported formats like PNG and JPEG.
 
 ## UTF8-CPP
 
 Link: [http://utfcpp.sourceforge.net](http://utfcpp.sourceforge.net)
 
+Compile switch: None
+
 A library that provides Unicode related functionality. Integrated directly into ezFoundation.
 
 ## xxHash
 
 Link: [https://github.com/Cyan4973/xxHash](https://github.com/Cyan4973/xxHash)
+
+Compile switch: None
 
 A very fast hash algorithm. Integrated directly into ezFoundation.
 
