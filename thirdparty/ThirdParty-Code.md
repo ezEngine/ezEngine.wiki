@@ -10,6 +10,8 @@ Open Asset Import Library, a portable Open Source library to import various well
 
 Link: [https://github.com/ocornut/imgui](https://github.com/ocornut/imgui)
 
+Compile switch: **EZ_3RDPARTY_IMGUI_SUPPORT**
+
 A nice library for easily creating ingame GUIs.
 
 ## DirectXTex
@@ -98,7 +100,7 @@ A library to generate navigation meshes from arbitrary 3D geometry.
 
 Link: [https://renderdoc.org](https://renderdoc.org)
 
-Compile switch: **currently none (TODO)**
+Compile switch: **EZ_3RDPARTY_RENDERDOC_SUPPORT**
   
 RenderDoc is a free MIT licensed stand-alone graphics debugger. The ezRenderDocPlugin enables full control over taking RenderDoc snapshots from within the engine.
 
