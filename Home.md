@@ -8,7 +8,7 @@ ezEngine is a free C++ game engine. It is built from the ground up for performan
 
 ![Testing Chamber](samples/TC1.jpg)
 
-[RTS Sample](RTS-Sample):
+[RTS Sample](RTS-Game-Plugin):
 
 ![RTS1](samples/RTS1.jpg)
 
