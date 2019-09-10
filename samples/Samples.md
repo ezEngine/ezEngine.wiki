@@ -14,4 +14,5 @@ Some samples may come purely as data (editor projects). Other samples require cu
 1. [ShaderExplorer Sample](ShaderExplorer-Sample)
 
 ## See Also
+* [Videos](Videos)
 * [Tools](Tools)
