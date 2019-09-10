@@ -10,6 +10,8 @@
 
 [Samples](Samples)
 
+[Contributing](Contributing)
+
 ---
 
 #### Code
@@ -19,13 +21,6 @@
 [Coding Guidelines](Coding-Guidelines)
 
 [Rendering](Rendering)
-
-
----
-
-#### Contributing
-
-
 
 
 ---
