@@ -1,3 +1,5 @@
+Follow [@ezEngineProject](https://twitter.com/ezEngineProject) to stay up to date.
+
 ## Release 9
 
 ### Editor
