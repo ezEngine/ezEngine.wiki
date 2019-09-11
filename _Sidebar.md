@@ -10,6 +10,8 @@
 
 [Samples](Samples)
 
+[Videos](Videos)
+
 [Contributing](Contributing)
 
 ---
