@@ -33,22 +33,35 @@ It is possible to [build with Clang on Windows](Building-with-Clang-on-Windows) 
 ### Dependencies
 
 * XQuartz 2.7.5 or higher
+* SFML-2.5.1
+* Qt 5.11 (optional)
 
+See [MacOS builds](MacOS-Builds) for details.
 
 ## Linux
 
 ### Versions
 
-* Ubuntu 12.4
+* Ubuntu 19.4
 
 ### Compilers
 
-* GCC 4.8 64 Bit
+* GCC 7 64 Bit
 
 ### Dependencies
 
 * uuid-dev
+* SFML-2.5.1
+* Qt 5.11 (optional)
 
+See [Linux builds](Linux-Builds) for details.
+
+## Android
+
+Versions:
+* Android 6.0 Marshmallow (API 23) or newer
+
+See [Android builds](Android-Builds) for details.
 
 ## See Also
 

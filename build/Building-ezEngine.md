@@ -17,6 +17,9 @@ ezEngine is currently only distributed as source, there are no precompiled binar
 ## Other Builds
 
 * [UWP Builds](UWP-Builds)
+* [Linux Builds](Linux-Builds)
+* [MacOS Builds](MacOS-Builds)
+* [Android Builds](Android-Builds)
 * [Building with Clang on Windows](Building-with-Clang-on-Windows)
 
 ## See Also
