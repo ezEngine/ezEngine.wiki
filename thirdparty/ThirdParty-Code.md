@@ -96,6 +96,14 @@ Compile switch: **EZ_ENABLE_QT_SUPPORT**
 
 Used for all desktop GUI code in the editor and tools.
 
+## Qt Advanced Docking System
+
+Link [https://github.com/githubuser0xFFFF/Qt-Advanced-Docking-System](https://github.com/githubuser0xFFFF/Qt-Advanced-Docking-System)
+
+Compile switch **EZ_3RDPARTY_ADS_SUPPORT**
+
+A docking system for Qt similiar to the one in visual studio. Used by the editor and inspector applications.
+
 ## Recast
 
 Compile switch: **EZ_3RDPARTY_RECAST_SUPPORT**
@@ -165,7 +173,3 @@ Link: [https://facebook.github.io/zstd](https://facebook.github.io/zstd)
 Compile switch: **EZ_3RDPARTY_ZSTD_SUPPORT**
 
 A very fast lossless compression library. It is used by ezCompressedStreamReaderZstd and ezCompressedStreamWriterZstd and also by ezArchive.
-
-
-
-
