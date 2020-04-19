@@ -1,26 +1,24 @@
-[Home](home)
+[Documentation](https://ezengine.github.io/docs)
 
-[What's New](What's-New)
+[What's New](https://ezengine.github.io/docs/releases/whats-new.html)
 
-[Building ezEngine](Building-ezEngine)
+[Building ezEngine](https://ezengine.github.io/docs/build/building-ez.html)
 
 [ezEditor](ezEditor)
 
-[Tools](Tools)
+[Tools](https://ezengine.github.io/docs#tools)
 
-[Samples](Samples)
+[Samples](https://ezengine.github.io/docs#samples)
 
-[Videos](Videos)
+[Videos](https://ezengine.github.io/docs/appendix/videos.html)
 
-[Contributing](Contributing)
+[Contributing](https://ezengine.github.io/docs/contribute/how-to-contribute.html)
 
 ---
 
 #### Code
 
-[API Documentation](API-Documentation)
-
-[Coding Guidelines](Coding-Guidelines)
+[API Documentation](https://ezengine.github.io/docs/api-docs/api-docs.html)
 
 [Rendering](Rendering)
 
